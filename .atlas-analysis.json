@@ -1,0 +1,241 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "Git",
+  "projectDescription": "Fast, scalable, distributed revision control system with rich command set for version control and collaboration",
+  "theme": "aspen",
+  "primaryColor": "#fa4c2a",
+  "lightColor": "#443b33",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart",
+              "tutorial"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/repositories",
+              "concepts/commits",
+              "concepts/branches",
+              "concepts/remotes",
+              "concepts/workflows"
+            ]
+          },
+          {
+            "group": "Everyday Commands",
+            "pages": [
+              "commands/init-clone",
+              "commands/staging-committing",
+              "commands/branching-merging",
+              "commands/remote-operations",
+              "commands/inspecting-history"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/configuration",
+              "guides/collaboration",
+              "guides/resolving-conflicts",
+              "guides/undoing-changes",
+              "guides/submodules",
+              "guides/advanced-workflows"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Command Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "reference/overview",
+              "reference/command-categories"
+            ]
+          },
+          {
+            "group": "Main Commands",
+            "pages": [
+              "reference/add",
+              "reference/commit",
+              "reference/push",
+              "reference/pull",
+              "reference/clone",
+              "reference/init",
+              "reference/branch",
+              "reference/checkout",
+              "reference/merge",
+              "reference/rebase",
+              "reference/log",
+              "reference/diff",
+              "reference/status",
+              "reference/fetch",
+              "reference/remote",
+              "reference/tag",
+              "reference/stash",
+              "reference/reset",
+              "reference/restore",
+              "reference/switch"
+            ]
+          },
+          {
+            "group": "Additional Commands",
+            "pages": [
+              "reference/archive",
+              "reference/bisect",
+              "reference/blame",
+              "reference/cherry-pick",
+              "reference/clean",
+              "reference/config",
+              "reference/describe",
+              "reference/grep",
+              "reference/mv",
+              "reference/revert",
+              "reference/rm",
+              "reference/show",
+              "reference/submodule",
+              "reference/worktree"
+            ]
+          },
+          {
+            "group": "Plumbing Commands",
+            "pages": [
+              "reference/plumbing/overview",
+              "reference/plumbing/cat-file",
+              "reference/plumbing/hash-object",
+              "reference/plumbing/ls-files",
+              "reference/plumbing/update-index",
+              "reference/plumbing/write-tree",
+              "reference/plumbing/read-tree"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Advanced Topics",
+        "groups": [
+          {
+            "group": "Internals",
+            "pages": [
+              "advanced/git-objects",
+              "advanced/refs",
+              "advanced/packfiles",
+              "advanced/commit-graph",
+              "advanced/index-format"
+            ]
+          },
+          {
+            "group": "Hooks",
+            "pages": [
+              "advanced/hooks/overview",
+              "advanced/hooks/client-side",
+              "advanced/hooks/server-side"
+            ]
+          },
+          {
+            "group": "Protocols & Formats",
+            "pages": [
+              "advanced/protocols/overview",
+              "advanced/protocols/http",
+              "advanced/protocols/pack",
+              "advanced/formats/bundle",
+              "advanced/formats/signature"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "advanced/config-files",
+              "advanced/gitattributes",
+              "advanced/gitignore",
+              "advanced/mailmap"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Contributing",
+        "groups": [
+          {
+            "group": "Developer Guide",
+            "pages": [
+              "contributing/overview",
+              "contributing/submitting-patches",
+              "contributing/coding-guidelines",
+              "contributing/reviewing",
+              "contributing/building-git"
+            ]
+          },
+          {
+            "group": "API Documentation",
+            "pages": [
+              "contributing/api/overview",
+              "contributing/api/error-handling",
+              "contributing/api/parse-options",
+              "contributing/api/trace2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Distributed version control system",
+    "Fast and efficient branching and merging",
+    "Strong support for non-linear development",
+    "Cryptographic authentication of history",
+    "Efficient handling of large projects",
+    "Powerful command-line interface",
+    "Extensive protocol and format support",
+    "Rich ecosystem of tools and integrations"
+  ],
+  "publicApiSurface": [
+    "git-add",
+    "git-commit",
+    "git-push",
+    "git-pull",
+    "git-clone",
+    "git-init",
+    "git-branch",
+    "git-checkout",
+    "git-merge",
+    "git-rebase",
+    "git-log",
+    "git-diff",
+    "git-status",
+    "git-fetch",
+    "git-remote",
+    "git-tag",
+    "git-stash",
+    "git-reset",
+    "git-restore",
+    "git-switch",
+    "git-bisect",
+    "git-blame",
+    "git-grep",
+    "git-show",
+    "git-config",
+    "git-submodule",
+    "git-worktree",
+    "git-cherry-pick",
+    "git-revert",
+    "git-archive",
+    "git-bundle",
+    "git-format-patch",
+    "git-am",
+    "git-apply",
+    "git-gc",
+    "git-fsck",
+    "git-reflog"
+  ]
+}
